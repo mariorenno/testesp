@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Painel Financeiro e Orçamentário IOC</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="eyebrow">Visão Executiva</span>
+        <h1 id="title">Painel Financeiro e Orçamentário IOC</h1>
+      </div>
+      <div class="meta-info" id="metaInfo">Carregando base de dados...</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Bloco Principal: Ordens Bancárias Consolidadas e Composição -->
+    <section id="ordersExecutiveSummary" aria-live="polite">
+      <div class="ob-loading">Carregando indicadores da Visão Executiva...</div>
+    </section>
+
+    <!-- Grade de KPIs Extras (alimentada externamente via data.json) -->
+    <section id="kpis" class="executive-extra-kpis" aria-label="Indicadores complementares"></section>
+
+    <!-- Painel de Detalhes / Repasses (alimentado externamente via data.json) -->
+    <section id="details" data-dataset="repasses" class="extra-detail-panel">
+      <div class="detail-header">
+        <div>
+          <h3 id="detailsTitle">Detalhamento de Repasses</h3>
+          <p id="detailsSubtitle">Consulte os registros carregados da base externa.</p>
+        </div>
+        <input
+          type="search"
+          id="searchSolicitacao"
+          class="search-input"
+          placeholder="Pesquisar Número da Solicitação"
+          aria-label="Número da Solicitação"
+        />
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Número da Solicitação</th>
+              <th>Favorecido / Observação</th>
+              <th class="num">Valor</th>
+            </tr>
+          </thead>
+          <tbody id="detailsTableBody">
+            <tr>
+              <td colspan="3" class="empty-cell">Aguardando dados externos...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

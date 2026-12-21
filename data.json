@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-21T13:00:00Z",
+  "source_updated_at": "21/12/2026 às 13:00",
+  "extra_kpis": [
+    {
+      "label": "Saldo Disponível",
+      "value": 450000.00,
+      "hint": "Atualizado conforme última publicação"
+    },
+    {
+      "label": "Execução Orçamentária",
+      "value": "78,40%",
+      "hint": "Percentual liquidado no exercício"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "ordens_bancarias",
+      "total": 1000000.00,
+      "rows": [
+        {
+          "numero_solicitacao": "2026SOL0001",
+          "favorecido": "Bolsista Pesquisador A",
+          "observacao": "Pagamento de bolsa",
+          "valor": 250000.00
+        },
+        {
+          "numero_solicitacao": "2026SOL0002",
+          "favorecido": "Fornecedor de Insumos Ltda",
+          "observacao": "Material laboratorial",
+          "valor": 500000.00
+        }
+      ]
+    },
+    {
+      "id": "diarias_pagas",
+      "total": 150000.00
+    },
+    {
+      "id": "publicacoes_pagas",
+      "total": 100000.00
+    },
+    {
+      "id": "repasses",
+      "rows": [
+        {
+          "numero_solicitacao": "2026SOL0001",
+          "favorecido": "Bolsista Pesquisador A",
+          "observacao": "Pagamento de bolsa",
+          "valor": 250000.00
+        },
+        {
+          "numero_solicitacao": "2026SOL0002",
+          "favorecido": "Fornecedor de Insumos Ltda",
+          "observacao": "Material laboratorial",
+          "valor": 500000.00
+        }
+      ]
+    }
+  ]
+}
